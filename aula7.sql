@@ -1,0 +1,2 @@
+DELETE    FROM    BANCO
+    WHERE    COD_BANCO    =    341;
